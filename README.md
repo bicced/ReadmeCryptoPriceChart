@@ -6,9 +6,9 @@ Display live cryptocurrency price charts directly in the README.md file.
 ```mermaid
 xychart-beta
   title "WETH-USDC"
-  x-axis [May-15,Jun-1,Jun-15,Jul-1,Jul-15,Aug-1,Aug-15,Sep-1,Sep-15,Oct-1,Oct-15,Nov-1]
-  y-axis "Closing Prices" 1613.19126791519 --> 2705.69
-  line [2221.95469456272,2001.52516545443,1791.29479125771,1613.19126791519,1916.83,1843.3,1880.86,2418.05,2399.07,2705.69,2440.96,2263.69]
+  x-axis [Jun-1,Jun-15,Jul-1,Jul-15,Aug-1,Aug-15,Sep-1,Sep-15,Oct-1,Oct-15,Nov-1,Nov-15]
+  y-axis "Closing Prices" 1613.1912679151899 --> 2705.6899999999996
+  line [2001.5253682499997,1791.29479125771,1613.1912679151899,1916.83,1843.2999999999997,1880.86,2418.05,2399.07,2705.6899999999996,2440.96,2273.56,1817.81]
 ```
 <!-- CHART_END -->
 
